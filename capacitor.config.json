@@ -1,0 +1,12 @@
+{
+  "appId": "edu.seu.zhuanpiao.prop",
+  "appName": "转票·反诈拍摄道具",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0f172a"
+  }
+}

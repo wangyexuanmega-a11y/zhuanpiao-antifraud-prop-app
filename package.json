@@ -1,0 +1,19 @@
+{
+  "name": "zhuanpiao-antifraud-prop-app",
+  "version": "2.0.0",
+  "private": true,
+  "description": "东南大学“平安东南·反诈免疫计划”《转票》（南京篇）纯本地可交互手机拍摄道具 App（PWA + Capacitor Android，零真实支付）",
+  "scripts": {
+    "start": "node serve.js",
+    "cap:add:android": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:open:android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0",
+    "@capacitor/android": "^6.2.0"
+  }
+}

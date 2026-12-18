@@ -1,0 +1,27 @@
+{
+  "name": "转票·反诈拍摄道具",
+  "short_name": "转票道具",
+  "description": "东南大学“平安东南·反诈免疫计划”《转票》（南京篇）纯本地全流程交互拍摄道具 App（绝无真实支付，支持离线拍摄）",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d1119",
+  "theme_color": "#0f172a",
+  "lang": "zh-CN",
+  "categories": ["utilities", "education"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
